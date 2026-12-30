@@ -3,7 +3,7 @@ entries:
   akhq:
   - apiVersion: v2
     appVersion: 0.29.2
-    created: "2026-12-07T08:18:58.66037+04:00"
+    created: "2026-12-30T09:31:07.339437+01:00"
     description: Helm chart for AKHQ, the Kafka GUI for Apache Kafka to manage topics,
       topics data, consumers group, schema registry, connect and more...
     digest: ed2efc8f5471a65d5c54f46edfd5426d67d0a18b2a00236298e13fab1f44fb20
@@ -26,7 +26,7 @@ entries:
     version: 0.29.2
   - apiVersion: v2
     appVersion: 0.27.1
-    created: "2026-12-07T08:18:58.65991+04:00"
+    created: "2026-12-30T09:31:07.338892+01:00"
     description: Helm chart for AKHQ, the Kafka GUI for Apache Kafka to manage topics,
       topics data, consumers group, schema registry, connect and more...
     digest: 81b0458af3a115350e1dcb9754bfb42b2a8d22699fa1948965d27050c23e1d8b
@@ -50,7 +50,7 @@ entries:
   allure-server:
   - apiVersion: v2
     appVersion: 2.13.4
-    created: "2026-12-07T08:18:58.660788+04:00"
+    created: "2026-12-30T09:31:07.339925+01:00"
     description: Allure Server application Helm chart for Kubernetes
     digest: 52dbd9e06d9aeef1681b3e461cd6d6a1e146043199ce2dbfdeea57bc1dbaaf19
     kubeVersion: '>=1.25.0-0'
@@ -62,7 +62,7 @@ entries:
   altinity-clickhouse-operator:
   - apiVersion: v2
     appVersion: 0.27.2
-    created: "2026-12-07T08:18:58.664254+04:00"
+    created: "2026-12-30T09:31:07.343319+01:00"
     description: 'Helm chart to deploy [altinity-clickhouse-operator](https://github.com/Altinity/clickhouse-operator).  The
       ClickHouse Operator creates, configures and manages ClickHouse clusters running
       on Kubernetes.  ## CRD Management  CRDs are automatically installed and updated
@@ -95,7 +95,7 @@ entries:
         url: https://argoproj.github.io/argo-helm/pgp_keys.asc
     apiVersion: v2
     appVersion: v3.6.3
-    created: "2026-12-07T08:18:58.67326+04:00"
+    created: "2026-12-30T09:31:07.352838+01:00"
     dependencies:
     - condition: redis-ha.enabled
       name: redis-ha
@@ -130,7 +130,7 @@ entries:
         url: https://argoproj.github.io/argo-helm/pgp_keys.asc
     apiVersion: v2
     appVersion: v3.5.3
-    created: "2026-12-07T08:18:58.681555+04:00"
+    created: "2026-12-30T09:31:07.361031+01:00"
     dependencies:
     - condition: redis-ha.enabled
       name: redis-ha
@@ -159,7 +159,7 @@ entries:
   atlantis:
   - apiVersion: v1
     appVersion: v0.36.0
-    created: "2026-12-07T08:18:58.682982+04:00"
+    created: "2026-12-30T09:31:07.36278+01:00"
     description: A Helm chart for Atlantis https://www.runatlantis.io
     digest: 7b5d060f9b455147df49aa0cf5facb17012bf482791150698a3085fe95707c1b
     home: https://www.runatlantis.io
@@ -182,7 +182,7 @@ entries:
   aws-ebs-csi-driver:
   - apiVersion: v2
     appVersion: 1.20.0
-    created: "2026-12-07T08:18:58.683709+04:00"
+    created: "2026-12-30T09:31:07.363571+01:00"
     description: A Helm chart for AWS EBS CSI Driver
     digest: 383f963db4c58d181972857bca23114a1102cebfe1937fdf645c5da2ee6a50e0
     home: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
@@ -206,7 +206,7 @@ entries:
           description: Custom controller.updateStrategy to set controller deployment strategy.
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-07T08:18:58.656846+04:00"
+    created: "2026-12-30T09:31:07.33438+01:00"
     description: A Helm chart for AWS EBS CSI Driver
     digest: 1dd0fda73f45c1c0fa19b9aefc149b2667dd4f187992bcf78058a8aa0556f767
     home: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
@@ -232,7 +232,7 @@ entries:
           description: Custom controller.updateStrategy to set controller deployment strategy.
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-07T08:18:58.657255+04:00"
+    created: "2026-12-30T09:31:07.334916+01:00"
     description: A Helm chart for AWS EBS CSI Driver
     digest: 3f51624c427c34eecee9b50fa8b9b91386804f5077f5e37474ed147dec5cdbfa
     home: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
@@ -255,7 +255,7 @@ entries:
   aws-efs-csi-driver:
   - apiVersion: v1
     appVersion: 2.0.0
-    created: "2026-12-07T08:18:58.658623+04:00"
+    created: "2026-12-30T09:31:07.337298+01:00"
     description: A Helm chart for AWS EFS CSI Driver
     digest: ad9d0b588b52231b62fbd370dd2d4cd0480c1c25ebafbc255876ab53ff2546d5
     home: https://github.com/kubernetes-sigs/aws-efs-csi-driver
@@ -277,7 +277,7 @@ entries:
     version: 2.0.0
   - apiVersion: v1
     appVersion: 1.1.1
-    created: "2026-12-07T08:18:58.658378+04:00"
+    created: "2026-12-30T09:31:07.336854+01:00"
     description: A Helm chart for AWS EFS CSI Driver
     digest: d2d6fa96266f08607d1e6155f05b16b4e4bbde7deb051d4304804bd4949c32ee
     home: https://github.com/kubernetes-sigs/aws-efs-csi-driver
@@ -299,7 +299,7 @@ entries:
     version: 1.1.1
   - apiVersion: v1
     appVersion: 1.1.0
-    created: "2026-12-07T08:18:58.657812+04:00"
+    created: "2026-12-30T09:31:07.335698+01:00"
     description: A Helm chart for AWS EFS CSI Driver
     digest: 2cccf824f43ce9e12c1d6b2f827a7a002234a51fefa2bae78d603f13d4c6b310
     home: https://github.com/kubernetes-sigs/aws-efs-csi-driver
@@ -321,7 +321,7 @@ entries:
     version: 1.1.0
   - apiVersion: v1
     appVersion: 0.0.1
-    created: "2026-12-07T08:18:58.657553+04:00"
+    created: "2026-12-30T09:31:07.335299+01:00"
     description: A Helm chart for AWS EFS CSI Driver
     digest: 3a3ff4b571a88e778c0a62357c2ea9c960a647985ddce28037f7e84b6341556a
     home: https://github.com/kubernetes-sigs/aws-efs-csi-driver
@@ -344,7 +344,7 @@ entries:
   aws-load-balancer-controller:
   - apiVersion: v2
     appVersion: v3.6.2
-    created: "2026-12-07T08:18:58.684861+04:00"
+    created: "2026-12-30T09:31:07.364941+01:00"
     description: AWS Load Balancer Controller Helm chart for Kubernetes
     digest: 9255bf39873b6cb31106dbe61dc87c3617bff4197783b5b94381811a13f99c3c
     home: https://github.com/aws/eks-charts
@@ -371,7 +371,7 @@ entries:
     version: 3.6.2
   - apiVersion: v1
     appVersion: v2.1.2
-    created: "2026-12-07T08:18:58.659055+04:00"
+    created: "2026-12-30T09:31:07.337841+01:00"
     description: AWS Load Balancer Controller Helm chart for Kubernetes
     digest: 7483dea37797f2ce73d3d31a0768adf33259b4a67584af94eeec2d94f02817a0
     home: https://github.com/aws/eks-charts
@@ -398,7 +398,7 @@ entries:
   aws-vpc-cni:
   - apiVersion: v1
     appVersion: v1.9.0
-    created: "2026-12-07T08:18:58.659497+04:00"
+    created: "2026-12-30T09:31:07.338422+01:00"
     description: A Helm chart for the AWS VPC CNI
     digest: 015d879876f11ca5a84ef112bfc9d70d93fc3d6b0c74f3853caf1106fdad9809
     home: https://github.com/aws/amazon-vpc-cni-k8s
@@ -420,8 +420,22 @@ entries:
     version: 1.1.8
   base:
   - apiVersion: v2
+    appVersion: 1.32.2
+    created: "2026-12-30T09:31:07.370746+01:00"
+    description: Helm chart for deploying Istio cluster resources and CRDs
+    digest: 0f03833c6bc321914a79f65a252f55c73b8e7ed8989d785bed863f9634a14a90
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    name: base
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://vdmpo.github.io/store/charts/base-1.32.2.tgz
+    version: 1.32.2
+  - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-07T08:18:58.688281+04:00"
+    created: "2026-12-30T09:31:07.368967+01:00"
     description: Helm chart for deploying Istio cluster resources and CRDs
     digest: 505ce0d9b6cf5d73a9998728fdf0821510a237470567e6c332164937c6850f05
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -435,7 +449,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-07T08:18:58.686351+04:00"
+    created: "2026-12-30T09:31:07.366971+01:00"
     description: Helm chart for deploying Istio cluster resources and CRDs
     digest: 6a5f3a628e31ea03994f5c8ff44804fcec54ac1b13893f1a3f3c26340c8f2015
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -457,7 +471,7 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T08:18:58.691425+04:00"
+    created: "2026-12-30T09:31:07.374496+01:00"
     description: A Helm chart for cert-manager
     digest: c27101f3f3e2349fb4a9e704316105bf7b52ad73b8c8257d3498ef7f2f6a4adc
     home: https://cert-manager.io
@@ -481,7 +495,7 @@ entries:
   chartmuseum:
   - apiVersion: v2
     appVersion: 0.16.3
-    created: "2026-12-07T08:18:58.692739+04:00"
+    created: "2026-12-30T09:31:07.375356+01:00"
     description: Host your own Helm Chart Repository
     digest: 8e1aa5c173adbe7b91f4b0c546f146019b6918d83487e5e71591b73dafa0d9b3
     home: https://github.com/helm/chartmuseum
@@ -504,7 +518,7 @@ entries:
   clickhouse:
   - apiVersion: v2
     appVersion: 25.3.6.10034
-    created: "2026-12-07T08:18:58.695989+04:00"
+    created: "2026-12-30T09:31:07.378884+01:00"
     dependencies:
     - alias: operator
       condition: operator.enabled
@@ -521,8 +535,23 @@ entries:
     version: 0.3.13
   cni:
   - apiVersion: v2
+    appVersion: 1.32.2
+    created: "2026-12-30T09:31:07.380748+01:00"
+    description: Helm chart for istio-cni components
+    digest: 9cee366a57150eaddd86c48f78382f54ace408aeb6a846bff531de7aaafd2932
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio-cni
+    - istio
+    name: cni
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://vdmpo.github.io/store/charts/cni-1.32.2.tgz
+    version: 1.32.2
+  - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-07T08:18:58.697142+04:00"
+    created: "2026-12-30T09:31:07.380112+01:00"
     description: Helm chart for istio-cni components
     digest: 8fa98238dd8dbf11ac1ebd00e27af9874f83ff40b54d2732c23941e251881c9a
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -537,7 +566,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-07T08:18:58.69657+04:00"
+    created: "2026-12-30T09:31:07.379512+01:00"
     description: Helm chart for istio-cni components
     digest: e7cfcbd6842f0b23026dc81bd99edd0e5da87d9f5e2e75b45a2dc2a69f873127
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -553,7 +582,7 @@ entries:
   connector:
   - apiVersion: v1
     appVersion: latest
-    created: "2026-12-07T08:18:58.697578+04:00"
+    created: "2026-12-30T09:31:07.381192+01:00"
     description: Twingate Connector helm chart
     digest: adda3a1fe3dea9b6f68de3bad43ed6033184ab364697ec1443f0d0f1205f683e
     home: https://www.twingate.com
@@ -565,7 +594,7 @@ entries:
   docker-auth:
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-07T08:18:58.697961+04:00"
+    created: "2026-12-30T09:31:07.381635+01:00"
     description: Docker Registry V2 authentication server
     digest: 1f968367c9fbd8e3b322c0986fc501d3827f180c5f81969646220ffd262fec9b
     home: https://github.com/cesanta/docker_auth
@@ -592,7 +621,7 @@ entries:
   docker-registry:
   - apiVersion: v1
     appVersion: 3.0.0
-    created: "2026-12-07T08:18:58.698579+04:00"
+    created: "2026-12-30T09:31:07.382337+01:00"
     description: A Helm chart for Docker Registry
     digest: 4279fca80994602f2b43edad632afed3608d88232d3f53fd86137647bb842304
     home: https://hub.docker.com/_/registry/
@@ -610,7 +639,7 @@ entries:
   dragonfly-operator:
   - apiVersion: v2
     appVersion: v1.1.10
-    created: "2026-12-07T08:18:58.699302+04:00"
+    created: "2026-12-30T09:31:07.38317+01:00"
     description: A Helm chart for dragonfly-operator
     digest: f571c2c3ac970b51123ab0fc0d8c4cc9e24cd1ea9089d93cf23f088d917a961b
     name: dragonfly-operator
@@ -639,7 +668,7 @@ entries:
           description: "Ensure container arguments are passed in as strings when extraArgs is a map (#6284) @vflaux."
     apiVersion: v2
     appVersion: 0.21.0
-    created: "2026-12-07T08:18:58.700085+04:00"
+    created: "2026-12-30T09:31:07.384267+01:00"
     description: ExternalDNS synchronizes exposed Kubernetes Services and Ingresses
       with DNS providers.
     digest: 5dd033a4b872bf641860695705ee460031d0bc695f114bf8926fee6736814e19
@@ -666,8 +695,24 @@ entries:
     version: 1.21.1
   gateway:
   - apiVersion: v2
+    appVersion: 1.32.2
+    created: "2026-12-30T09:31:07.386169+01:00"
+    description: Helm chart for deploying Istio gateways
+    digest: 8106b253bd19d5d247f84801fc04a32602a453aad234e50951955fcf0cdb4c88
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - gateways
+    name: gateway
+    sources:
+    - https://github.com/istio/istio
+    type: application
+    urls:
+    - https://vdmpo.github.io/store/charts/gateway-1.32.2.tgz
+    version: 1.32.2
+  - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-07T08:18:58.701113+04:00"
+    created: "2026-12-30T09:31:07.385562+01:00"
     description: Helm chart for deploying Istio gateways
     digest: 61d1d24cd0d6f79fbd8a3367c7e0e0b873989309db673b64c13a37c3fbc5c546
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -683,7 +728,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-07T08:18:58.700594+04:00"
+    created: "2026-12-30T09:31:07.385012+01:00"
     description: Helm chart for deploying Istio gateways
     digest: bfeb6ecf73586e6992c038daae518d11795e932a7c2d034f6e16c7e60638757e
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -700,7 +745,7 @@ entries:
   gitlab-runner:
   - apiVersion: v1
     appVersion: 18.4.0
-    created: "2026-12-07T08:18:58.701993+04:00"
+    created: "2026-12-30T09:31:07.387149+01:00"
     description: GitLab Runner
     digest: e8f1812d3ff9d7ca887201f22aaba0bfd80076b5370c234dea975725fe216ffe
     icon: https://gitlab.com/uploads/-/system/project/avatar/250833/runner_logo.png
@@ -726,7 +771,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-12-07T08:18:58.704161+04:00"
+    created: "2026-12-30T09:31:07.389637+01:00"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
     digest: 59f6647b8c0aa12267722fa0ade16713fb0b16a1af932227af2065fdd1a7f3bc
@@ -749,8 +794,24 @@ entries:
     version: 4.12.1
   istiod:
   - apiVersion: v2
+    appVersion: 1.32.2
+    created: "2026-12-30T09:31:07.393266+01:00"
+    description: Helm chart for istio control plane
+    digest: a9dac4cecc539a40783b896ddca99f91de4293215a18ecab29aa09c64381c3c5
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - istiod
+    - istio-discovery
+    name: istiod
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://vdmpo.github.io/store/charts/istiod-1.32.2.tgz
+    version: 1.32.2
+  - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-07T08:18:58.70655+04:00"
+    created: "2026-12-30T09:31:07.392084+01:00"
     description: Helm chart for istio control plane
     digest: 17d275e3661e2e943a1ab630386bacab0cda76ea007978351a3a10fe9f4050d4
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -766,7 +827,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-07T08:18:58.705352+04:00"
+    created: "2026-12-30T09:31:07.390871+01:00"
     description: Helm chart for istio control plane
     digest: d49e3ac3100e9c24efbd3a7c26e8e6dd707431f8c06f203182ba54a2e8651a74
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -783,7 +844,7 @@ entries:
   job:
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T08:18:58.707034+04:00"
+    created: "2026-12-30T09:31:07.393762+01:00"
     dependencies:
     - name: common
       repository: https://kubernetes-charts-incubator.storage.googleapis.com/
@@ -805,7 +866,7 @@ entries:
   kminion:
   - apiVersion: v2
     appVersion: v2.2.5
-    created: "2026-12-07T08:18:58.707452+04:00"
+    created: "2026-12-30T09:31:07.394409+01:00"
     description: A Helm chart to deploy KMinion - a Prometheus Exporter for Apache
       Kafka
     digest: 32e2ee36d0b0a045061d4e1490780fef905b4c85d7a23659819c5cb128aaa119
@@ -827,7 +888,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: v0.95.2
-    created: "2026-12-07T08:18:58.741824+04:00"
+    created: "2026-12-30T09:31:07.427643+01:00"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -903,7 +964,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: v0.92.1
-    created: "2026-12-07T08:18:58.72423+04:00"
+    created: "2026-12-30T09:31:07.410768+01:00"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -975,7 +1036,7 @@ entries:
           url: https://github.com/ownkube/kubernetes-events-exporter
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T08:18:58.74225+04:00"
+    created: "2026-12-30T09:31:07.4281+01:00"
     description: Export Kubernetes events to multiple destinations with routing and
       filtering
     digest: eef3fb6c004a13247e3e11bd4d0d0cee525a5c016d585e09ad1a29d3eb53380f
@@ -998,7 +1059,7 @@ entries:
   loki:
   - apiVersion: v2
     appVersion: 3.5.3
-    created: "2026-12-07T08:18:58.748567+04:00"
+    created: "2026-12-30T09:31:07.43502+01:00"
     dependencies:
     - alias: minio
       condition: minio.enabled
@@ -1049,7 +1110,7 @@ entries:
           description: "Stop rendering `annotations: null` on the cert-manager `Issuer`, which referenced an undefined `additionalAnnotations` value. This mirrors the earlier APIService fix and prevents permanent GitOps `OutOfSync`."
     apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-07T08:18:58.749217+04:00"
+    created: "2026-12-30T09:31:07.43577+01:00"
     description: Metrics Server is a scalable, efficient source of container resource
       metrics for Kubernetes built-in autoscaling pipelines.
     digest: c2ca1185c01e6e7f53dd1b7d131f0c9b3fa50e003ed068b784563a1b5a3422a1
@@ -1076,7 +1137,7 @@ entries:
   nexus-repository-manager:
   - apiVersion: v2
     appVersion: 3.64.0
-    created: "2026-12-07T08:18:58.749692+04:00"
+    created: "2026-12-30T09:31:07.43625+01:00"
     deprecated: true
     description: DEPRECATED Sonatype Nexus Repository Manager - Universal Binary repository
     digest: d50e9e3c0576e4e69bc9a12b7ec6139fc1acb2453c0a4fe1f80139d004a919c2
@@ -1103,7 +1164,7 @@ entries:
   nfs-subdir-external-provisioner:
   - apiVersion: v1
     appVersion: 4.0.2
-    created: "2026-12-07T08:18:58.750042+04:00"
+    created: "2026-12-30T09:31:07.436647+01:00"
     description: nfs-subdir-external-provisioner is an automatic provisioner that
       used your *already configured* NFS server, automatically creating Persistent
       Volumes.
@@ -1123,7 +1184,7 @@ entries:
   opensearch:
   - apiVersion: v2
     appVersion: 3.6.0
-    created: "2026-12-07T08:18:58.750929+04:00"
+    created: "2026-12-30T09:31:07.43754+01:00"
     description: A Helm chart for OpenSearch
     digest: ca273ab819658024253fac6a81d289d8cace24b668f8d50c6995910e658d7d90
     home: https://opensearch.org
@@ -1144,7 +1205,7 @@ entries:
   opensearch-dashboards:
   - apiVersion: v2
     appVersion: 3.6.0
-    created: "2026-12-07T08:18:58.751919+04:00"
+    created: "2026-12-30T09:31:07.438056+01:00"
     description: A Helm chart for OpenSearch Dashboards
     digest: b56342cd19377c125cb50a644434e8f5967ce86556587b47731944decb1b1bf2
     maintainers:
@@ -1163,7 +1224,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: "9.19"
-    created: "2026-12-07T08:18:58.753605+04:00"
+    created: "2026-12-30T09:31:07.439745+01:00"
     description: pgAdmin4 is a web based administration tool for PostgreSQL database
     digest: 48d3c50269daa7aab8c3c6ea80334a3ad1e99eb7110079d0e2b410582242023e
     home: https://www.pgadmin.org/
@@ -1184,7 +1245,7 @@ entries:
     version: 1.72.0
   - apiVersion: v1
     appVersion: "9.2"
-    created: "2026-12-07T08:18:58.752528+04:00"
+    created: "2026-12-30T09:31:07.438658+01:00"
     description: pgAdmin4 is a web based administration tool for PostgreSQL database
     digest: 29d84ff5559251218967b78d339899c8632248cb10682549921d2ff2cbe4b4b8
     home: https://www.pgadmin.org/
@@ -1206,7 +1267,7 @@ entries:
   policy-reporter:
   - apiVersion: v2
     appVersion: 3.7.3
-    created: "2026-12-07T08:18:58.756126+04:00"
+    created: "2026-12-30T09:31:07.442384+01:00"
     description: 'Policy Reporter watches for PolicyReport Resources. It creates Prometheus
       Metrics and can send rule validation events to different targets like Loki,
       Elasticsearch, Slack or Discord '
@@ -1226,7 +1287,7 @@ entries:
   postgres-operator:
   - apiVersion: v2
     appVersion: 2.0.3
-    created: "2026-12-07T08:18:58.759973+04:00"
+    created: "2026-12-30T09:31:07.446358+01:00"
     description: Postgres Operator creates and manages PostgreSQL clusters running
       in Kubernetes
     digest: 3e8607ab3a76d0ae097e767050dd7d5349eca9074614c561dc50953e2445c992
@@ -1248,7 +1309,7 @@ entries:
     version: 2.0.3
   - apiVersion: v2
     appVersion: 1.15.1
-    created: "2026-12-07T08:18:58.757076+04:00"
+    created: "2026-12-30T09:31:07.443264+01:00"
     description: Postgres Operator creates and manages PostgreSQL clusters running
       in Kubernetes
     digest: 9f3edc3d796105c02c04eaae28a78e58fb08c1847a9de012245fd6ac2c0d2c00
@@ -1271,7 +1332,7 @@ entries:
   postgres-operator-ui:
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-07T08:18:58.760303+04:00"
+    created: "2026-12-30T09:31:07.446771+01:00"
     description: Postgres Operator UI provides a graphical interface for a convenient
       database-as-a-service user experience
     digest: e87ed898079a852957a67a4caf3fbd27b9098e413f5d961b7a771a6ae8b3e17c
@@ -1295,7 +1356,7 @@ entries:
   prometheus-blackbox-exporter:
   - apiVersion: v2
     appVersion: v0.25.0
-    created: "2026-12-07T08:18:58.761412+04:00"
+    created: "2026-12-30T09:31:07.448116+01:00"
     description: Prometheus Blackbox Exporter
     digest: da8e1ecf585b9b7b4a2fa21601732cfa047e636f620b683a4e9dcc7c84c44739
     home: https://github.com/prometheus/blackbox_exporter
@@ -1324,7 +1385,7 @@ entries:
   prometheus-cloudwatch-exporter:
   - apiVersion: v1
     appVersion: 0.16.0
-    created: "2026-12-07T08:18:58.761912+04:00"
+    created: "2026-12-30T09:31:07.448615+01:00"
     description: A Helm chart for prometheus cloudwatch-exporter
     digest: 08092b2ee466c626118281512da3b147206172aea72b58203e6a7eaa31aca631
     home: https://github.com/prometheus/cloudwatch_exporter
@@ -1352,7 +1413,7 @@ entries:
   prometheus-postgres-exporter:
   - apiVersion: v2
     appVersion: v0.17.1
-    created: "2026-12-07T08:18:58.762438+04:00"
+    created: "2026-12-30T09:31:07.449149+01:00"
     description: A Helm chart for prometheus postgres-exporter
     digest: 1cfeb4d09f8245f7218eae9481ee8bef699e54137792dc6c892ee8ab702573c6
     home: https://github.com/prometheus-community/postgres_exporter
@@ -1380,7 +1441,7 @@ entries:
   prometheus-redis-exporter:
   - apiVersion: v2
     appVersion: v1.94.0
-    created: "2026-12-07T08:18:58.762931+04:00"
+    created: "2026-12-30T09:31:07.449629+01:00"
     description: Prometheus exporter for Redis metrics
     digest: 61bb2790da800b32ace67052aed802b2d66cdd8817b7abaccf03043227855786
     home: https://github.com/oliver006/redis_exporter
@@ -1417,7 +1478,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 2.12.1
-    created: "2026-12-07T08:18:58.765729+04:00"
+    created: "2026-12-30T09:31:07.452273+01:00"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1447,7 +1508,7 @@ entries:
     version: 4.4.6
   raw:
   - apiVersion: v2
-    created: "2026-12-07T08:18:58.76597+04:00"
+    created: "2026-12-30T09:31:07.45253+01:00"
     description: A place for all the Kubernetes resources which don't already have
       a home
     digest: 936b33d5e15a7ead0580c8ad1bf62af2ce41d57ab7bba877bf5712faa5ec27e3
@@ -1469,7 +1530,7 @@ entries:
   strimzi-kafka-operator:
   - apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-12-07T08:18:58.773619+04:00"
+    created: "2026-12-30T09:31:07.460395+01:00"
     description: 'Strimzi: Apache Kafka running on Kubernetes'
     digest: a244949a63447acc2630f00b89d3854f013cf84601654ae27b1c687cf1d70dfe
     home: https://strimzi.io/
@@ -1494,7 +1555,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-07T08:18:58.770693+04:00"
+    created: "2026-12-30T09:31:07.45765+01:00"
     description: 'Strimzi: Apache Kafka running on Kubernetes'
     digest: d80c9500049594926d2258345ffd04556abef0cbef9aa3f9ae8be25d96635c74
     home: https://strimzi.io/
@@ -1519,7 +1580,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-07T08:18:58.768419+04:00"
+    created: "2026-12-30T09:31:07.455203+01:00"
     description: 'Strimzi: Apache Kafka running on Kubernetes'
     digest: afb2e7c9fd95eefef689097fc57740975f588f5285d1af1c00ef26cceff5f7c3
     home: https://strimzi.io/
@@ -1545,7 +1606,7 @@ entries:
   tempo-distributed:
   - apiVersion: v2
     appVersion: 2.9.0
-    created: "2026-12-07T08:18:58.778346+04:00"
+    created: "2026-12-30T09:31:07.465305+01:00"
     dependencies:
     - alias: minio
       condition: minio.enabled
@@ -1592,7 +1653,7 @@ entries:
   valkey:
   - apiVersion: v2
     appVersion: 9.1.2
-    created: "2026-12-07T08:18:58.779385+04:00"
+    created: "2026-12-30T09:31:07.466388+01:00"
     description: A Helm chart for Kubernetes
     digest: 64d43433d6b80addb012dd7c21a1bf674bf034dc51210b6bf8eae9ddaf83740f
     home: https://valkey.io/valkey-helm/
@@ -1617,7 +1678,7 @@ entries:
       charts.openshift.io/name: HashiCorp Vault
     apiVersion: v2
     appVersion: 2.0.4
-    created: "2026-12-07T08:18:58.781468+04:00"
+    created: "2026-12-30T09:31:07.468419+01:00"
     description: Official HashiCorp Vault Chart
     digest: df4c37fac32496892ff1e1d6fd7954d3a402cc7b1b2b4c2226af11b8a57564c4
     home: https://www.vaultproject.io
@@ -1643,7 +1704,7 @@ entries:
   vault-secrets-operator:
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-07T08:18:58.784009+04:00"
+    created: "2026-12-30T09:31:07.470934+01:00"
     description: Official Vault Secrets Operator Chart
     digest: 5c360b71b7813a321b0c522a08435b1edf62f9e0dbad5672030d9e56624fcd05
     kubeVersion: '>=1.21.0-0'
@@ -1656,7 +1717,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-07T08:18:58.782764+04:00"
+    created: "2026-12-30T09:31:07.469669+01:00"
     description: Official Vault Secrets Operator Chart
     digest: 5019344a8781114a42e125551bdd9578885f512921ba4a76fd1186c11dce02db
     kubeVersion: '>=1.21.0-0'
@@ -1681,7 +1742,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.57.0-distroless-libc
-    created: "2026-12-07T08:18:58.785591+04:00"
+    created: "2026-12-30T09:31:07.472345+01:00"
     description: A lightweight, ultra-fast tool for building observability pipelines
     digest: 51c9ac4d4e248437a12245ba837be1bb3b1d9e97971369ee67efedc13904cbd4
     home: https://vector.dev/
@@ -1728,7 +1789,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 3.19.1
-    created: "2026-12-07T08:18:58.786781+04:00"
+    created: "2026-12-30T09:31:07.473338+01:00"
     description: A Prometheus exporter for certificates focusing on expiration monitoring
     digest: 1429c8e42be54b7813170f2a3f10e3d387ceb127d609204ef5a86148a94d58c7
     home: https://github.com/enix/x509-certificate-exporter
@@ -1756,8 +1817,23 @@ entries:
     version: 3.19.1
   ztunnel:
   - apiVersion: v2
+    appVersion: 1.32.2
+    created: "2026-12-30T09:31:07.474728+01:00"
+    description: Helm chart for istio ztunnel components
+    digest: bc9409fec307c9adda8b1c33aa5f7aa20b1d711a2b623969a119915851602239
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio-ztunnel
+    - istio
+    name: ztunnel
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://vdmpo.github.io/store/charts/ztunnel-1.32.2.tgz
+    version: 1.32.2
+  - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-07T08:18:58.787725+04:00"
+    created: "2026-12-30T09:31:07.474256+01:00"
     description: Helm chart for istio ztunnel components
     digest: 1ee5cc123b8f13d668b79f1cb25ef052a30fad1c772e4d000607b931b5cc9d93
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -1772,7 +1848,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-07T08:18:58.787253+04:00"
+    created: "2026-12-30T09:31:07.473799+01:00"
     description: Helm chart for istio ztunnel components
     digest: 6fa9f7f88ae68fe7c84df4ef09711639bc8bc38b31769e85336676ebd8ae70b5
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -1785,4 +1861,4 @@ entries:
     urls:
     - https://vdmpo.github.io/store/charts/ztunnel-1.31.1.tgz
     version: 1.31.1
-generated: "2026-12-07T08:18:58.655125+04:00"
+generated: "2026-12-30T09:31:07.333282+01:00"
